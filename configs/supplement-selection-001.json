@@ -1,0 +1,14 @@
+{
+  "candidate": "condition-supplement-001",
+  "initial_adapter": "outputs/condition-search-001/lr-high/training/adapter",
+  "evaluation": "Same 280 development validation images before/after; same size-normalized copies; new deduplicated source validation images",
+  "promotion": {
+    "original_joint_macro_f1_min_delta": 0.0,
+    "normalized_joint_macro_f1_min_delta": 0.0,
+    "external_joint_accuracy_min_delta": 0.0,
+    "require_strict_improvement_in_at_least_one_protocol": true,
+    "automatic_deployment": false
+  },
+  "budget": {"max_trials": 1, "training_seconds": 300, "whole_run_seconds": 1200},
+  "claim_limit": "One-seed continued-training pilot; gains cannot be attributed solely to new data. New source holdout is development validation, not an untouched field test. No old final-test scoring."
+}

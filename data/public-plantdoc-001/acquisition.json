@@ -1,0 +1,54 @@
+{
+  "status": "failed",
+  "source": {
+    "revision": "5467f6012d78d1c446145d5f582da6096f852ae8",
+    "url": "https://github.com/pratikkayal/PlantDoc-Dataset",
+    "license": "CC-BY-4.0",
+    "credit": "Davinder Singh, Naman Jain, Pranjali Jain, Pratikkumar Kayal, Sudhakar Kumawat, Nipun Batra; PlantDoc (2020)",
+    "label_mapping": {
+      "Corn Gray leaf spot": "maize_gray_leaf_spot"
+    },
+    "limitation": "Internet-scraped photos; repository license does not establish item-level ownership."
+  },
+  "manifest_sha256": "73ef358095f23ff6e6902c1e7f817cdfaa094df74b2965f83339dea7ef5f8c1b",
+  "policy": "Reject exact/32-bit near matches against ALL original rows and earlier accepted images, including flips/rotations. SHA-based 80/20 development split; PlantDoc original test is validation-only. No original image decoded or reassigned.",
+  "changes": "EXIF orientation applied; metadata removed; RGB JPEG quality 95; original label retained only where unambiguous",
+  "accepted": [],
+  "rejected": [
+    {
+      "source_id": "train/Corn Gray leaf spot/0796.16graylspot.jpg",
+      "reason": "exact_or_near_existing"
+    },
+    {
+      "source_id": "train/Corn Gray leaf spot/1192.jpg",
+      "reason": "exact_or_near_existing"
+    },
+    {
+      "source_id": "train/Corn Gray leaf spot/1193.jpg",
+      "reason": "exact_or_near_existing"
+    },
+    {
+      "source_id": "train/Corn Gray leaf spot/1355.51grayleafspot.jpg",
+      "reason": "exact_or_near_existing"
+    },
+    {
+      "source_id": "train/Corn Gray leaf spot/18largegls0732_copy-143B1EC97E96BA58322.jpg",
+      "reason": "exact_or_near_existing"
+    },
+    {
+      "source_id": "train/Corn Gray leaf spot/2013Corn_GrayLeafSpot_0815_0003.JPG.jpg",
+      "reason": "exact_or_near_existing"
+    },
+    {
+      "source_id": "train/Corn Gray leaf spot/2013Corn_GrayLeaf_0820_0003.JPG.jpg",
+      "reason": "exact_or_near_existing"
+    },
+    {
+      "source_id": "train/Corn Gray leaf spot/2015070295153021.jpg",
+      "reason": "exact_or_near_existing"
+    }
+  ],
+  "limit": 100,
+  "counts": {},
+  "error": "HTTPError: HTTP Error 404: Not Found"
+}

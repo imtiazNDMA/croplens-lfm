@@ -21,6 +21,7 @@ unsloth_compiled_cache/
 /data/raw/
 /data/private/
 /data/normalized-tune/*.jpg
+/data/public-*/*.jpg
 /outputs/
 /checkpoints/
 /models/

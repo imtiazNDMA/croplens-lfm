@@ -1,0 +1,112 @@
+{
+  "status": "complete",
+  "decision": "keep_development_candidate",
+  "deployed": false,
+  "adapter": "outputs/condition-supplement-001/adapter",
+  "adapter_sha256": {
+    "README.md": "b8c82b9e890fed970999fd68d419badb6cc1bba722221cfe2967f5455f275bca",
+    "adapter_config.json": "b2991b4474a581acd3839b24eabb8e5fa05d643a1178c841212fd78e8d89216f",
+    "adapter_model.safetensors": "8a2dd00ca87ed30f1b5c05bac824ce7a5366ea38519a95cb0e7034b5e00164c9",
+    "chat_template.jinja": "c20dd9d9f7497c9e520eb51203500604b00f19c9ad54d883066d93a8b8ee8d09",
+    "condition-pilot.json": "ad2f862c53d637cefa02b5e609db8dddf293017bbcfaaa592022a0d660f12faa",
+    "processor_config.json": "c70448272e6c85a2bf3f3d55359f07e070b746e9f4c7c6271724d8955fac385b",
+    "tokenizer.json": "f3910942aa907c48b0cc20ec426ee38bfa8dcda8feecf035ced981918cb30f14",
+    "tokenizer_config.json": "fa2a6ed1a8dc472e6daf06cd794740dc6fd9998abceaa264651d52dac3659f6f"
+  },
+  "report_sha256": "1c122783ddc826dbe39ef23d5dc8eea991b373b08568e01be56bfdb05687d0c2",
+  "policy_sha256": "b9dcbbe3fddd23301f275780dca74183181f07b14b772e44647e8a21d4e62ac7",
+  "policy": {
+    "candidate": "condition-supplement-001",
+    "initial_adapter": "outputs/condition-search-001/lr-high/training/adapter",
+    "evaluation": "Same 280 development validation images before/after; same size-normalized copies; new deduplicated source validation images",
+    "promotion": {
+      "original_joint_macro_f1_min_delta": 0.0,
+      "normalized_joint_macro_f1_min_delta": 0.0,
+      "external_joint_accuracy_min_delta": 0.0,
+      "require_strict_improvement_in_at_least_one_protocol": true,
+      "automatic_deployment": false
+    },
+    "budget": {
+      "max_trials": 1,
+      "training_seconds": 300,
+      "whole_run_seconds": 1200
+    },
+    "claim_limit": "One-seed continued-training pilot; gains cannot be attributed solely to new data. New source holdout is development validation, not an untouched field test. No old final-test scoring."
+  },
+  "metrics": {
+    "original": {
+      "images": 280,
+      "before_accuracy": 0.8964285714285715,
+      "after_accuracy": 0.9607142857142857,
+      "before_macro_f1": 0.8978560020315542,
+      "after_macro_f1": 0.9605195974295128,
+      "before_invalid": 1,
+      "after_invalid": 0,
+      "corrected": 20,
+      "regressed": 2
+    },
+    "normalized": {
+      "images": 280,
+      "before_accuracy": 0.8607142857142858,
+      "after_accuracy": 0.8892857142857142,
+      "before_macro_f1": 0.8668904155995449,
+      "after_macro_f1": 0.8902021944443655,
+      "before_invalid": 3,
+      "after_invalid": 0,
+      "corrected": 21,
+      "regressed": 13
+    },
+    "external": {
+      "images": 32,
+      "before_accuracy": 0.65625,
+      "after_accuracy": 1.0,
+      "before_macro_f1": 0.05660377358490566,
+      "after_macro_f1": 0.07142857142857142,
+      "before_invalid": 0,
+      "after_invalid": 0,
+      "corrected": 11,
+      "regressed": 0
+    }
+  },
+  "actual_counts": {
+    "train": {
+      "cotton_aphid": 50,
+      "cotton_bacterial_blight": 50,
+      "cotton_healthy": 50,
+      "cotton_wilt": 50,
+      "maize_armyworm": 50,
+      "maize_common_rust": 50,
+      "maize_gray_leaf_spot": 50,
+      "maize_healthy": 50,
+      "sugarcane_healthy": 178,
+      "sugarcane_mosaic": 50,
+      "sugarcane_red_rot": 50,
+      "sugarcane_yellow_rust": 50,
+      "wheat_healthy": 50,
+      "wheat_powdery_mildew": 50
+    },
+    "val": {
+      "cotton_aphid": 20,
+      "cotton_bacterial_blight": 20,
+      "cotton_healthy": 20,
+      "cotton_wilt": 20,
+      "maize_armyworm": 20,
+      "maize_common_rust": 20,
+      "maize_gray_leaf_spot": 20,
+      "maize_healthy": 20,
+      "sugarcane_healthy": 20,
+      "sugarcane_mosaic": 20,
+      "sugarcane_red_rot": 20,
+      "sugarcane_yellow_rust": 20,
+      "wheat_healthy": 20,
+      "wheat_powdery_mildew": 20
+    },
+    "external_val": {
+      "sugarcane_healthy": 32
+    }
+  },
+  "mlflow_run_id": "be21c3e616d24989a42b490c51b34dd2",
+  "training_seconds": 127.989,
+  "elapsed_seconds": 611.557,
+  "peak_allocated_gib": 3.359
+}
