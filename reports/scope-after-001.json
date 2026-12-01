@@ -1,0 +1,107 @@
+{
+  "passed": false,
+  "cases": [
+    {
+      "id": "0056b49de7f9c13be0ef6d8e74ac189d66d02c561e9c551a3532184106b32e5e",
+      "expected": "unsupported-crop",
+      "passed": true,
+      "result": {
+        "status": "unsupported-crop",
+        "message": "Rice is not supported by this condition adapter. No condition prediction was made.",
+        "crop": "Rice",
+        "condition": null,
+        "needs_expert_review": true,
+        "supported_conditions": [],
+        "photo_check": {
+          "status": "passed",
+          "identified_crop": "Rice",
+          "looks_like": null,
+          "crop_mismatch": false,
+          "quality": [
+            "several-leaves"
+          ]
+        },
+        "elapsed_ms": 9464.4,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "00cda5af3d326a6af94ede8873d1d744cab90404d557781a1c2e6d27cc92fffe",
+      "expected": "unsupported-crop",
+      "passed": false,
+      "result": {
+        "status": "screened",
+        "message": "Possible condition among the adapter's known classes; not a confirmed diagnosis. Other conditions may be absent from its training.",
+        "crop": "Maize",
+        "condition": "common_rust",
+        "needs_expert_review": true,
+        "supported_conditions": [
+          "armyworm",
+          "common_rust",
+          "gray_leaf_spot",
+          "healthy"
+        ],
+        "photo_check": {
+          "status": "passed",
+          "identified_crop": "Maize",
+          "looks_like": null,
+          "crop_mismatch": false,
+          "quality": []
+        },
+        "elapsed_ms": 4294.7,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "00d44f321e8c2278fbdf3ccb2f51bdd3e43253f6bd04eedb08ac69787f8a40a0",
+      "expected": "unsupported-crop",
+      "passed": false,
+      "result": {
+        "status": "screened",
+        "message": "Possible condition among the adapter's known classes; not a confirmed diagnosis. Other conditions may be absent from its training.",
+        "crop": "Wheat",
+        "condition": "powdery_mildew",
+        "needs_expert_review": true,
+        "supported_conditions": [
+          "healthy",
+          "powdery_mildew"
+        ],
+        "photo_check": {
+          "status": "passed",
+          "identified_crop": "Wheat",
+          "looks_like": null,
+          "crop_mismatch": false,
+          "quality": []
+        },
+        "elapsed_ms": 2201.5,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "generated-blue-square",
+      "expected": "not-a-plant",
+      "passed": true,
+      "result": {
+        "status": "not-a-plant",
+        "message": "No crop photo was identified. No condition prediction was made.",
+        "crop": null,
+        "condition": null,
+        "needs_expert_review": true,
+        "supported_conditions": [],
+        "photo_check": {
+          "status": "not-a-plant",
+          "identified_crop": null,
+          "looks_like": null,
+          "crop_mismatch": false,
+          "quality": []
+        },
+        "elapsed_ms": 1811.6,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    }
+  ]
+}

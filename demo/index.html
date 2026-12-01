@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CropLens · Local crop screening</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header><a class="wordmark" href="/">CropLens<span>FIELD NOTES / VISION LAB</span></a><span class="local">Local inference</span></header>
+  <main>
+    <p class="eyebrow">COTTON · MAIZE · SUGARCANE · WHEAT</p>
+    <h1>A closer look<br>at your crop.</h1>
+    <p class="intro">Confirm the actual crop before screening. Crop identification is only a suggestion; this adapter does not support rice. An independent photo check flags nonplants and image problems, but can also be wrong. Images stay on your local machine/network and are not saved.</p>
+    <section class="workspace" aria-label="Photo screening workspace">
+      <form id="screen-form" class="specimen">
+        <div class="section-label">Photo</div>
+        <div class="image-frame"><img id="preview" alt="Selected crop photo" hidden><p id="empty-preview">Choose a clear photo of one crop.<br><span>The image preview appears here.</span></p></div>
+        <label for="photo">Crop photo <span>JPEG, PNG or WebP · up to 10 MiB</span></label>
+        <input id="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
+        <label for="crop-choice">Confirm the actual crop <span>Identification is only a suggestion. Choose the crop you know before condition screening; the model can still withhold an answer.</span></label>
+        <select id="crop-choice"><option value="Auto">Identify from photo</option><option>Cotton</option><option>Maize</option><option>Sugarcane</option><option>Wheat</option><option>Rice</option></select>
+        <button id="screen-button" type="submit" disabled>Identify crop <span aria-hidden="true">↗</span></button>
+      </form>
+      <section class="reading" aria-labelledby="reading-heading">
+        <div class="section-label" id="reading-heading">Model reading</div>
+        <p id="status" role="status" aria-live="polite">Checking the local model…</p>
+        <dl id="result" hidden><dt>Crop confirmed by you</dt><dd id="crop"></dd><dt>Possible condition — limited known classes</dt><dd id="condition"></dd></dl>
+        <p id="scope" class="utility"></p>
+        <p id="timing" class="utility"></p>
+        <aside><strong>Limited condition coverage.</strong><p>The condition adapter knows 14 crop–condition classes. For wheat, it knows only healthy and powdery mildew: it cannot assess wheat rusts or leaf blight. A returned label is a hypothesis, not confirmation. The independent crop check can also be wrong.</p></aside>
+        <details><summary>Supported conditions</summary><div id="supported"></div></details>
+      </section>
+    </section>
+    <footer><span id="version">Frozen release</span><span>Liquid LFM2.5-VL · Unsloth LoRA</span><a href="/docs">API reference</a></footer>
+  </main>
+</body>
+</html>

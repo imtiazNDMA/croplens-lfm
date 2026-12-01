@@ -1,0 +1,9 @@
+{
+  "review_date": "2026-11-23",
+  "decision": "exclude_entire_batch_from_condition_supplement_001",
+  "automatically_accepted_images": 8,
+  "reason": "A visual spot-check found the only provisional validation image is a multi-crop/multi-disease collage with printed class names. The small residual batch offers no trustworthy external evaluation after exclusion.",
+  "identified_bad_image": "6731b3a5dd97010b83a2d0818ac4fe1c2101b63b73cd4470c592ac17579543ad.jpg",
+  "source_id": "train/Corn Gray leaf spot/FJ_010_F17220_B00010.jpg",
+  "scope": "Engineering quality review, not expert disease annotation. No attempt to relabel or crop a panel into training."
+}

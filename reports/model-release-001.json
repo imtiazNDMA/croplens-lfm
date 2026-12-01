@@ -1,0 +1,44 @@
+{
+  "release_id": "condition-release-001",
+  "adapter": "outputs/condition-search-001/lr-high/training/adapter",
+  "selected_mlflow_run_id": "bd122d1d690f4309ac4db6f01f8c05aa",
+  "base_revision": "919fde3d022e3f90a4716006f993938ee8c2eb97",
+  "config": {
+    "classes": [
+      "cotton_aphid",
+      "cotton_bacterial_blight",
+      "cotton_healthy",
+      "cotton_wilt",
+      "maize_armyworm",
+      "maize_common_rust",
+      "maize_gray_leaf_spot",
+      "maize_healthy",
+      "sugarcane_healthy",
+      "sugarcane_mosaic",
+      "sugarcane_red_rot",
+      "sugarcane_yellow_rust",
+      "wheat_healthy",
+      "wheat_powdery_mildew"
+    ],
+    "seed": 3407,
+    "train_per_class": 50,
+    "val_per_class": 20,
+    "steps": 400,
+    "batch": 4,
+    "learning_rate": 0.0004,
+    "rank": 8
+  },
+  "adapter_sha256": {
+    "README.md": "b8c82b9e890fed970999fd68d419badb6cc1bba722221cfe2967f5455f275bca",
+    "adapter_config.json": "b2991b4474a581acd3839b24eabb8e5fa05d643a1178c841212fd78e8d89216f",
+    "adapter_model.safetensors": "f0053bbd44d8dce06acc463e45d2070e4d9a27cedeab19c54a768f0edbf8fccf",
+    "chat_template.jinja": "c20dd9d9f7497c9e520eb51203500604b00f19c9ad54d883066d93a8b8ee8d09",
+    "condition-pilot.json": "ddea5d53da1f45704aa7fadeebfa8ce1021bcdaeca9fa9cbf19aeb0a6e29eaaf",
+    "processor_config.json": "c70448272e6c85a2bf3f3d55359f07e070b746e9f4c7c6271724d8955fac385b",
+    "tokenizer.json": "f3910942aa907c48b0cc20ec426ee38bfa8dcda8feecf035ced981918cb30f14",
+    "tokenizer_config.json": "03882ba125e080f879caff6da1b73ddc86f9887010fdc2645ce50f360a9e30e4"
+  },
+  "manifest_sha256": "f3e404e075ea9289545afb080b84a54e25f5016f0407560c5ffe869a750ec6ed",
+  "selection_sha256": "6789ce8d7a2657fb2b00335350a2ed290a5e0ceecab76240e8f8ef96fe090e07",
+  "training_subsets_sha256": "8e0744a6e665415086bf08cc5e97e6e8d565418b993da9785fa4095d1529bb90"
+}
