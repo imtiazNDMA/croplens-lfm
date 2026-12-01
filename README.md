@@ -4,9 +4,13 @@
 
 CropLens investigates whether [Liquid AI's LFM2.5-VL-1.6B](https://huggingface.co/LiquidAI/LFM2.5-VL-1.6B), adapted with [Unsloth](https://unsloth.ai/docs/models/tutorials/lfm2.5.md) and LoRA, can identify supported crops, reject unsuitable photos, and screen a limited set of crop conditions efficiently.
 
-> **Tracked autoresearch session completed:** the selected crop–condition adapter reaches **90.0% exact accuracy / 0.8998 joint macro F1** on the same 280-image validation set, up from the fine-tuned reference's **87.86% / 0.8785** (untuned base: 27.5% / 0.2311). Three trials are recorded in local MLflow at **http://localhost:5000**. These are development results, not field accuracy. See [autoresearch + MLflow](docs/autoresearch-mlflow.md).
+> **Current local testing: http://localhost:9901. Confirm the crop before screening.** Auto now offers only a crop suggestion, Rice is outside this condition adapter, and nonplant/unsupported results are withheld. See [confirmed-crop screening and its limitations](docs/guarded-screening.md). The previous frozen adapter's **90.18%** source-project test score and the new candidate's **96.07%** development score are not arbitrary-photo field accuracy. Experiment tracking remains at **http://localhost:5000**.
 
 ## The question
+
+**Three-seed confirmation (2026-12-01):** supplemental continued training passed the aggregate development guardrails in all three seeds. Mean exact crop–condition accuracy is **94.52% ± 2.09 pp** on original validation and **89.40% ± 1.49 pp** normalized (sample SD across seeds). Every saved-adapter prediction reproduced. Healthy-sugarcane recall remains unstable across seeds, so this is development reproducibility, not field readiness or a new release. See [three-seed results and limitations](docs/seed-confirmation.md).
+
+**Latest development candidate (2026-11-23):** added 128 provenance-tracked healthy-sugarcane field photos to 700 replay images and continued the selected adapter. Matched 280-image validation improved **89.64% → 96.07%**, size-normalized validation **86.07% → 88.93%**, and a 32-image new-source healthy-only holdout **65.63% → 100%**. All saved-adapter validation predictions were reproduced independently. These are development results, not a new final-test score or deployment. See [supplemental-data pilot](docs/supplement-pilot.md).
 
 Can a small VLM improve on its untuned crop-photo predictions under a fixed compute budget—and when does a specialist classifier remain the better choice?
 
@@ -50,6 +54,8 @@ Every reported number will link to a run, data revision, evaluator, and hardware
 ## Start here
 
 - [Living project plan](fine-tuning.md): scope, phases, decision log, and current checklist.
+- [Supplemental-data pilot](docs/supplement-pilot.md): source selection, deduplication, matched validation, independent reload and the new development candidate.
+- [Frozen release and local demo](docs/local-demo.md): held-out evaluation, actual HTTP smoke check, restart instructions, and limits.
 - [Autoresearch + MLflow](docs/autoresearch-mlflow.md): measured search results, selected adapter, experiment tracking, and UI instructions.
 - [Crop-and-condition fine-tune](docs/condition-pilot.md): latest matched evaluation, per-class results, saved adapter, and inference command.
 - [Crop-only fine-tune and inference](docs/crop-pilot.md): measured before/after results, saved adapter, and limitations.

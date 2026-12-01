@@ -1,8 +1,16 @@
 # CropLens: Vision-Language Model Fine-Tuning Plan
 
+**Three-seed confirmation completed (2026-12-01):** [results](docs/seed-confirmation.md), [aggregate report](reports/condition-supplement-seeds-001.json). Seeds 3407/42/2026 all pass the aggregate development guardrails: mean original accuracy **94.52% ± 2.09 percentage points** (sample SD), normalized **89.40% ± 1.49 pp**. Identical photos/parent/baselines were verified, metrics recomputed, and all 592 saved-adapter predictions per seed reproduced independently. Healthy-sugarcane recall is unstable (original 50–100%, normalized 30–85%), so keep the existing development candidate without release promotion. New independently grouped field evaluation remains pending; the old final test was not rescored.
+
+**Current user-testing correction:** [confirmed-crop screening](docs/guarded-screening.md) now prevents automatic disease assignment on unsupported photos, requires an explicit crop selection, withholds unavailable/disagreeing readings, and explains limited class coverage. A second VLM alone failed the rice regression, so it is not treated as authoritative crop verification. This is an application/inference correction; the 96.07% development score does not establish field reliability.
+
+**Latest development update (2026-11-23):** [supplemental-data pilot](docs/supplement-pilot.md) completed. Acquired 160 source-labelled healthy sugarcane field photos from the author-traceable CC-BY-4.0 dataset (128 train / 32 development validation); excluded the insect-only collection and a residual PlantDoc batch with a mixed-disease collage. Continued the selected adapter for 400 bounded steps with 700 original replay photos and class-balanced sampling. Fresh matched validation: **89.64% → 96.07%**, normalized **86.07% → 88.93%**, new-source healthy-only **65.63% → 100%**. All 592 saved-adapter validation predictions reproduced independently. Candidate: `outputs/condition-supplement-001/adapter`, MLflow `be21c3e616d24989a42b490c51b34dd2`. Kept as a development candidate; no new final-test scoring or deployment.
+
+**Historical frozen release (2026-11-13):** selected adapter evaluated once on all 1,039 supported test images: 90.18% joint accuracy / 0.8783 joint macro F1; size-normalized accuracy 82.29%. Current guarded development testing uses http://localhost:9901, with MLflow at http://localhost:5000. [Historical results and current deployment instructions](docs/local-demo.md). No field validation or public weight release has occurred.
+
 > Living project plan, experiment roadmap, and publication brief.
-> Created: 2026-11-11. Last updated: 2026-11-13.
-> Status: three-candidate, MLflow-tracked autoresearch session completed on 14 condition classes. Selected rank-8 / LR 4e-4 adapter reaches 90.0% exact crop–condition validation accuracy and 0.8998 joint macro F1, versus the fine-tuned reference's 87.86% / 0.8785. MLflow UI is live at http://localhost:5000. Final-test and field evaluation remain pending.
+> Created: 2026-11-11. Last updated: 2026-12-01.
+> Status: initial condition search, historical frozen-adapter test evaluation, supplemental continued training and three-seed development confirmation completed. The supplemental candidate remains experimental; an independent field holdout and release decision are pending. See the dated results above for distinct evaluation scopes.
 
 **Latest completed experiment:** [condition-pilot-001](docs/condition-pilot.md), 700 balanced cleaned-pool training images, 280 validation images, 400 steps, 114.248 seconds training. [Measured report](reports/condition-pilot-001.json). Cotton, maize, sugarcane, and wheat have healthy/condition examples; rice is deferred pending healthy data. Prior [crop-pilot-002](docs/crop-pilot.md) is a separate five-crop, 100-validation-image experiment. Prioritize training and matched evaluation rather than additional exhaustive preparation.
 
@@ -628,7 +636,9 @@ Use `docs/article/substack-draft.md` in the standalone repository as the working
 - [x] Establish baseline metrics on the `tune` part ([docs/baselines.md](docs/baselines.md)): untuned LFM crop identification 5.0% with 67.8% false stops and 23.3% invalid answers; Qwen 51.2%; ConvNeXt 98.4% (shortcut-prone). Acceptance targets: the portal's #93 bars (crop identification at least 97%, false stops at most 2%, non-plants stopped at least 95%, other plants stopped at least 85%), plus the size-normalised score reported beside every result.
 - [x] Implement/test condition-focused bounded supervision, protected fingerprints, metric recomputation, completed-worker resume, and local MLflow tracking.
 - [x] Run the initial three-candidate daytime condition search; all candidates completed, original 30-minute deadline preserved across the UI interruption.
-- [ ] Confirm the winner across three seeds and evaluate locked tests.
+- [x] Acquire provenance-tracked supplemental field images, filter duplicates/rotations, and run one bounded continued-training candidate with original replay and matched original/normalized/new-source validation. Independently reload and reproduce all 592 candidate validation predictions.
+- [x] Confirm supplemental continued training across three seeds on fixed development photos; all aggregate guardrails pass, with healthy-sugarcane class instability recorded.
+- [ ] Evaluate a new independently grouped final field holdout; the historical frozen adapter's old test result is not a field result or a final score for the supplemental candidate.
 - [ ] Complete error analysis, model/dataset cards, and demo.
 - [ ] Finish the complete article and verify reproduction instructions.
 - [ ] Publish approved repository artifacts and Substack article.
@@ -659,6 +669,7 @@ Use `docs/article/substack-draft.md` in the standalone repository as the working
 
 | Date | Decision/update | Rationale |
 | --- | --- | --- |
+| 2026-11-23 | Keep condition-supplement-001 as the development candidate, without replacing the frozen release | Passed predeclared original-F1, normalized-F1 and external-accuracy guardrails; all reload predictions reproduced. New data covers healthy sugarcane only, so disease field validation and seed confirmation are still needed. |
 | 2026-11-11 | Plan LFM2.5-VL-1.6B with Unsloth language-side LoRA and frozen vision encoder | Strongest inspected exact-checkpoint training evidence; reproduction still required |
 | 2026-11-11 | Start with photo checks and evaluate screening separately | Preserve task boundaries and make gains/failures measurable |
 | 2026-11-11 | Use fixed training work with hard daytime session limits | Reproducibility and explicit no-overnight requirement |
