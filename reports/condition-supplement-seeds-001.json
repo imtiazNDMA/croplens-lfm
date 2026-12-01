@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "status": "complete",
+  "decision": "development_seed_guardrails_passed_no_release_promotion",
+  "deployed": false,
+  "seeds": [3407, 42, 2026],
+  "data_seed": 3407,
+  "initial_adapter": "outputs/condition-search-001/lr-high/training/adapter",
+  "counts": {"training": 828, "original_validation": 280, "normalized_validation": 280, "healthy_sugarcane_validation": 32},
+  "verification": {
+    "identical_training_and_validation_rows": true,
+    "identical_parent_before_predictions": true,
+    "parent_fingerprint_unchanged": true,
+    "fixed_config_and_environment_match": true,
+    "raw_answer_metrics_recomputed": true,
+    "reload_report_hashes_and_adapter_fingerprints_match": true,
+    "reload_prediction_changes": 0,
+    "reload_cases_per_seed": 592,
+    "all_mlflow_runs_finished": true
+  },
+  "aggregate": {
+    "original": {
+      "joint_accuracy": {"mean": 0.9452380952380952, "sample_sd": 0.020926661703865465, "min": 0.9214285714285714, "max": 0.9607142857142857},
+      "joint_macro_f1": {"mean": 0.9443906877377466, "sample_sd": 0.02219440613476986, "min": 0.91907846875296, "max": 0.9605195974295128}
+    },
+    "normalized": {
+      "joint_accuracy": {"mean": 0.894047619047619, "sample_sd": 0.01486904285332953, "min": 0.8821428571428571, "max": 0.9107142857142857},
+      "joint_macro_f1": {"mean": 0.8939627675693117, "sample_sd": 0.017626833337389933, "min": 0.8785196935792513, "max": 0.9131664146843181}
+    },
+    "healthy_sugarcane_only": {
+      "joint_accuracy": {"mean": 0.9895833333333334, "sample_sd": 0.018042195912175804, "min": 0.96875, "max": 1.0},
+      "supported_macro_f1": {"mean": 0.9947089947089947, "sample_sd": 0.009164289987136948, "min": 0.9841269841269841, "max": 1.0}
+    }
+  },
+  "runs": [
+    {"seed": 3407, "name": "condition-supplement-001", "mlflow_run_id": "be21c3e616d24989a42b490c51b34dd2", "training_seconds": 127.989, "elapsed_seconds": 611.557, "peak_allocated_gib": 3.359},
+    {"seed": 42, "name": "condition-supplement-seed-42", "mlflow_run_id": "962bf6e445b94217a67019e153633929", "training_seconds": 117.272, "elapsed_seconds": 585.605, "peak_allocated_gib": 3.361},
+    {"seed": 2026, "name": "condition-supplement-seed-2026", "mlflow_run_id": "d1b4b7b82450432a9a2288774cf7896f", "training_seconds": 119.08, "elapsed_seconds": 581.234, "peak_allocated_gib": 3.381}
+  ],
+  "artifact_convention": "Each run has reports/<name>.json, reports/<name>-summary.json, reports/<name>-reload.json and outputs/<name>/adapter.",
+  "limitations": [
+    "Three continued-training seeds from one fixed parent, not three full-pipeline seeds.",
+    "Same development photos reused across seeds; sample SD is seed variability, not a field-accuracy confidence interval.",
+    "Original healthy-sugarcane recall ranges from 50% to 100%; normalized recall ranges from 30% to 85%.",
+    "The 32 supplemental validation images cover healthy sugarcane only and are not a geographically independent field test.",
+    "No new final-test scoring, public release, or deployment."
+  ]
+}

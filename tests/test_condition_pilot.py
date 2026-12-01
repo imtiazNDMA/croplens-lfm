@@ -35,6 +35,16 @@ class ConditionPilotTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             select_rows(rows[2:4], rows, self.config())
 
+    def test_fixed_data_seed_preserves_photos_across_training_seeds(self):
+        rows = [{**row, "path": f"{row['path']}/{i}", "sha256": f"{row['sha256']}/{i}",
+                 "group": f"{row['group']}/{i}"} for row in self.rows() for i in range(10)]
+        pool = [row for row in rows if row["split"] == "train"]
+        original = select_rows(pool, rows, self.config())
+        for seed in (42, 2026):
+            config = {**self.config(), "seed": seed, "data_seed": 3407}
+            self.assertEqual(select_rows(pool, rows, config), original)
+        self.assertNotEqual(select_rows(pool, rows, {**self.config(), "seed": 42}), original)
+
     def test_healthy_coverage_and_heldout_overlap_are_required(self):
         rows = self.rows()
         with self.assertRaises(ValueError):
