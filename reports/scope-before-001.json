@@ -1,0 +1,53 @@
+{
+  "passed": false,
+  "cases": [
+    {
+      "id": "0056b49de7f9c13be0ef6d8e74ac189d66d02c561e9c551a3532184106b32e5e",
+      "expected": "unsupported-crop",
+      "passed": false,
+      "result": {
+        "crop": "Wheat",
+        "condition": "powdery_mildew",
+        "elapsed_ms": 1412.0,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "00cda5af3d326a6af94ede8873d1d744cab90404d557781a1c2e6d27cc92fffe",
+      "expected": "unsupported-crop",
+      "passed": false,
+      "result": {
+        "crop": "Maize",
+        "condition": "common_rust",
+        "elapsed_ms": 1119.4,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "00d44f321e8c2278fbdf3ccb2f51bdd3e43253f6bd04eedb08ac69787f8a40a0",
+      "expected": "unsupported-crop",
+      "passed": false,
+      "result": {
+        "crop": "Wheat",
+        "condition": "powdery_mildew",
+        "elapsed_ms": 1486.5,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "generated-blue-square",
+      "expected": "not-a-plant",
+      "passed": false,
+      "result": {
+        "crop": "Maize",
+        "condition": "healthy",
+        "elapsed_ms": 1071.1,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    }
+  ]
+}

@@ -24,7 +24,7 @@ CROPS = ["Cotton", "Maize", "Rice", "Sugarcane", "Wheat"]
 QUESTION = "Identify the crop in this image. Answer with exactly one of: Cotton, Maize, Rice, Sugarcane, Wheat."
 
 
-def load_image(path):
+def load_image(path, max_side=384):
     with Image.open(path) as raw:
         orientation = raw.getexif().get(274, 1)
         image = raw.convert("RGB")
@@ -35,7 +35,8 @@ def load_image(path):
         if orientation in transforms:
             image = image.transpose(transforms[orientation])
         image.info.clear()  # Keep pixels/orientation without reserializing malformed source EXIF.
-        image.thumbnail((384, 384), Image.Resampling.LANCZOS)
+        if max_side is not None:
+            image.thumbnail((max_side, max_side), Image.Resampling.LANCZOS)
         return image.copy()
 
 

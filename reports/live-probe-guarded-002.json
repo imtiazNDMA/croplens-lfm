@@ -1,0 +1,427 @@
+{
+  "passed": true,
+  "matches_recorded_predictions": true,
+  "correct_version": true,
+  "predicted_crops": [
+    "Cotton",
+    "Maize",
+    "Sugarcane",
+    "Wheat"
+  ],
+  "screened": 16,
+  "withheld": 0,
+  "results": [
+    {
+      "truth": "cotton_healthy",
+      "sha256": "a7caf465a2a1078d62867b3386464870a6c3b2839412154305df63a2341f322b",
+      "expected": "cotton_healthy",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training. The independent photo check could not verify your crop selection.",
+      "crop": "Cotton",
+      "condition": "healthy",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "aphid",
+        "bacterial_blight",
+        "healthy",
+        "wilt"
+      ],
+      "photo_check": {
+        "status": "unsupported-crop",
+        "identified_crop": null,
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 3878.4,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "maize_healthy",
+      "sha256": "7fb666becacf84c55e0b491aa7765876747d8283e20e7f9788edb4ac7a0298b4",
+      "expected": "maize_healthy",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training. The independent photo check could not verify your crop selection.",
+      "crop": "Maize",
+      "condition": "healthy",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "armyworm",
+        "common_rust",
+        "gray_leaf_spot",
+        "healthy"
+      ],
+      "photo_check": {
+        "status": "crop-unclear",
+        "identified_crop": null,
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 1764.9,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "sugarcane_healthy",
+      "sha256": "9687b3e7bfaa01058e93a17050097605178b2e43ea728836b986794bc905f871",
+      "expected": "sugarcane_healthy",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training.",
+      "crop": "Sugarcane",
+      "condition": "healthy",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "healthy",
+        "mosaic",
+        "red_rot",
+        "yellow_rust"
+      ],
+      "photo_check": {
+        "status": "passed",
+        "identified_crop": "Sugarcane",
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 2146.1,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "wheat_healthy",
+      "sha256": "2a1747bbb38ccf84bd05005eb88b43944566997610299073e4a0c9355a75c294",
+      "expected": "wheat_healthy",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training. The independent photo check could not verify your crop selection.",
+      "crop": "Wheat",
+      "condition": "healthy",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "healthy",
+        "powdery_mildew"
+      ],
+      "photo_check": {
+        "status": "crop-unclear",
+        "identified_crop": null,
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 1825.4,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "cotton_aphid",
+      "sha256": "2c950c866a701bb6ed9d10741899efb9347b928acde73310ff6e2370ef9ee5e3",
+      "expected": "cotton_aphid",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training. The independent photo check could not verify your crop selection.",
+      "crop": "Cotton",
+      "condition": "aphid",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "aphid",
+        "bacterial_blight",
+        "healthy",
+        "wilt"
+      ],
+      "photo_check": {
+        "status": "unsupported-crop",
+        "identified_crop": null,
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 1860.7,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "maize_gray_leaf_spot",
+      "sha256": "a2d6312dc9b0f780dc2b4765ac0fe91d92c33747d236c6b75e281801c503c396",
+      "expected": "maize_gray_leaf_spot",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training.",
+      "crop": "Maize",
+      "condition": "gray_leaf_spot",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "armyworm",
+        "common_rust",
+        "gray_leaf_spot",
+        "healthy"
+      ],
+      "photo_check": {
+        "status": "passed",
+        "identified_crop": "Maize",
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 1857.2,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "sugarcane_red_rot",
+      "sha256": "4fd18ac30add137d7242604f8c23b356f5dc2b389d5d8e521d40562f6f20632f",
+      "expected": "sugarcane_red_rot",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training.",
+      "crop": "Sugarcane",
+      "condition": "red_rot",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "healthy",
+        "mosaic",
+        "red_rot",
+        "yellow_rust"
+      ],
+      "photo_check": {
+        "status": "passed",
+        "identified_crop": "Sugarcane",
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 2276.3,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "wheat_powdery_mildew",
+      "sha256": "db0c5c9f34b5056db5968a1b341ae2e533ca81601830a4a97e6ada0e1e2d8133",
+      "expected": "wheat_powdery_mildew",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training. The independent photo check could not verify your crop selection. Photo limitations: several-leaves.",
+      "crop": "Wheat",
+      "condition": "powdery_mildew",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "healthy",
+        "powdery_mildew"
+      ],
+      "photo_check": {
+        "status": "passed",
+        "identified_crop": "Rice",
+        "looks_like": null,
+        "crop_mismatch": true,
+        "quality": [
+          "several-leaves"
+        ]
+      },
+      "elapsed_ms": 2097.8,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "wheat_powdery_mildew",
+      "sha256": "db0c5c9f34b5056db5968a1b341ae2e533ca81601830a4a97e6ada0e1e2d8133",
+      "expected": "wheat_powdery_mildew",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training. The independent photo check could not verify your crop selection. Photo limitations: several-leaves.",
+      "crop": "Wheat",
+      "condition": "powdery_mildew",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "healthy",
+        "powdery_mildew"
+      ],
+      "photo_check": {
+        "status": "passed",
+        "identified_crop": "Rice",
+        "looks_like": null,
+        "crop_mismatch": true,
+        "quality": [
+          "several-leaves"
+        ]
+      },
+      "elapsed_ms": 1910.9,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "sugarcane_red_rot",
+      "sha256": "4fd18ac30add137d7242604f8c23b356f5dc2b389d5d8e521d40562f6f20632f",
+      "expected": "sugarcane_red_rot",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training.",
+      "crop": "Sugarcane",
+      "condition": "red_rot",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "healthy",
+        "mosaic",
+        "red_rot",
+        "yellow_rust"
+      ],
+      "photo_check": {
+        "status": "passed",
+        "identified_crop": "Sugarcane",
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 2244.5,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "maize_gray_leaf_spot",
+      "sha256": "a2d6312dc9b0f780dc2b4765ac0fe91d92c33747d236c6b75e281801c503c396",
+      "expected": "maize_gray_leaf_spot",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training.",
+      "crop": "Maize",
+      "condition": "gray_leaf_spot",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "armyworm",
+        "common_rust",
+        "gray_leaf_spot",
+        "healthy"
+      ],
+      "photo_check": {
+        "status": "passed",
+        "identified_crop": "Maize",
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 1880.9,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "cotton_aphid",
+      "sha256": "2c950c866a701bb6ed9d10741899efb9347b928acde73310ff6e2370ef9ee5e3",
+      "expected": "cotton_aphid",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training. The independent photo check could not verify your crop selection.",
+      "crop": "Cotton",
+      "condition": "aphid",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "aphid",
+        "bacterial_blight",
+        "healthy",
+        "wilt"
+      ],
+      "photo_check": {
+        "status": "unsupported-crop",
+        "identified_crop": null,
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 1955.9,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "wheat_healthy",
+      "sha256": "2a1747bbb38ccf84bd05005eb88b43944566997610299073e4a0c9355a75c294",
+      "expected": "wheat_healthy",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training. The independent photo check could not verify your crop selection.",
+      "crop": "Wheat",
+      "condition": "healthy",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "healthy",
+        "powdery_mildew"
+      ],
+      "photo_check": {
+        "status": "crop-unclear",
+        "identified_crop": null,
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 1892.0,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "sugarcane_healthy",
+      "sha256": "9687b3e7bfaa01058e93a17050097605178b2e43ea728836b986794bc905f871",
+      "expected": "sugarcane_healthy",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training.",
+      "crop": "Sugarcane",
+      "condition": "healthy",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "healthy",
+        "mosaic",
+        "red_rot",
+        "yellow_rust"
+      ],
+      "photo_check": {
+        "status": "passed",
+        "identified_crop": "Sugarcane",
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 2315.6,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "maize_healthy",
+      "sha256": "7fb666becacf84c55e0b491aa7765876747d8283e20e7f9788edb4ac7a0298b4",
+      "expected": "maize_healthy",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training. The independent photo check could not verify your crop selection.",
+      "crop": "Maize",
+      "condition": "healthy",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "armyworm",
+        "common_rust",
+        "gray_leaf_spot",
+        "healthy"
+      ],
+      "photo_check": {
+        "status": "crop-unclear",
+        "identified_crop": null,
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 1933.4,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "cotton_healthy",
+      "sha256": "a7caf465a2a1078d62867b3386464870a6c3b2839412154305df63a2341f322b",
+      "expected": "cotton_healthy",
+      "status": "screened",
+      "message": "Possible condition among the adapter's known classes, using your confirmed crop; not a confirmed diagnosis. Other conditions may be absent from its training. The independent photo check could not verify your crop selection.",
+      "crop": "Cotton",
+      "condition": "healthy",
+      "needs_expert_review": true,
+      "supported_conditions": [
+        "aphid",
+        "bacterial_blight",
+        "healthy",
+        "wilt"
+      ],
+      "photo_check": {
+        "status": "unsupported-crop",
+        "identified_crop": null,
+        "looks_like": null,
+        "crop_mismatch": false,
+        "quality": []
+      },
+      "elapsed_ms": 2016.6,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    }
+  ]
+}

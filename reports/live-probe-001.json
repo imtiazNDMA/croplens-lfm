@@ -1,0 +1,173 @@
+{
+  "passed": true,
+  "matches_recorded_predictions": true,
+  "correct_version": true,
+  "predicted_crops": [
+    "Cotton",
+    "Maize",
+    "Sugarcane",
+    "Wheat"
+  ],
+  "results": [
+    {
+      "truth": "cotton_healthy",
+      "sha256": "a7caf465a2a1078d62867b3386464870a6c3b2839412154305df63a2341f322b",
+      "expected": "cotton_healthy",
+      "crop": "Cotton",
+      "condition": "healthy",
+      "elapsed_ms": 553.5,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "maize_healthy",
+      "sha256": "7fb666becacf84c55e0b491aa7765876747d8283e20e7f9788edb4ac7a0298b4",
+      "expected": "maize_healthy",
+      "crop": "Maize",
+      "condition": "healthy",
+      "elapsed_ms": 323.9,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "sugarcane_healthy",
+      "sha256": "9687b3e7bfaa01058e93a17050097605178b2e43ea728836b986794bc905f871",
+      "expected": "sugarcane_healthy",
+      "crop": "Sugarcane",
+      "condition": "healthy",
+      "elapsed_ms": 537.2,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "wheat_healthy",
+      "sha256": "2a1747bbb38ccf84bd05005eb88b43944566997610299073e4a0c9355a75c294",
+      "expected": "wheat_healthy",
+      "crop": "Wheat",
+      "condition": "healthy",
+      "elapsed_ms": 325.1,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "cotton_aphid",
+      "sha256": "2c950c866a701bb6ed9d10741899efb9347b928acde73310ff6e2370ef9ee5e3",
+      "expected": "cotton_aphid",
+      "crop": "Cotton",
+      "condition": "aphid",
+      "elapsed_ms": 575.6,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "maize_gray_leaf_spot",
+      "sha256": "a2d6312dc9b0f780dc2b4765ac0fe91d92c33747d236c6b75e281801c503c396",
+      "expected": "maize_gray_leaf_spot",
+      "crop": "Maize",
+      "condition": "gray_leaf_spot",
+      "elapsed_ms": 435.3,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "sugarcane_red_rot",
+      "sha256": "4fd18ac30add137d7242604f8c23b356f5dc2b389d5d8e521d40562f6f20632f",
+      "expected": "sugarcane_red_rot",
+      "crop": "Sugarcane",
+      "condition": "red_rot",
+      "elapsed_ms": 434.0,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "wheat_powdery_mildew",
+      "sha256": "db0c5c9f34b5056db5968a1b341ae2e533ca81601830a4a97e6ada0e1e2d8133",
+      "expected": "wheat_powdery_mildew",
+      "crop": "Wheat",
+      "condition": "powdery_mildew",
+      "elapsed_ms": 405.7,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "wheat_powdery_mildew",
+      "sha256": "db0c5c9f34b5056db5968a1b341ae2e533ca81601830a4a97e6ada0e1e2d8133",
+      "expected": "wheat_powdery_mildew",
+      "crop": "Wheat",
+      "condition": "powdery_mildew",
+      "elapsed_ms": 433.6,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "sugarcane_red_rot",
+      "sha256": "4fd18ac30add137d7242604f8c23b356f5dc2b389d5d8e521d40562f6f20632f",
+      "expected": "sugarcane_red_rot",
+      "crop": "Sugarcane",
+      "condition": "red_rot",
+      "elapsed_ms": 505.6,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "maize_gray_leaf_spot",
+      "sha256": "a2d6312dc9b0f780dc2b4765ac0fe91d92c33747d236c6b75e281801c503c396",
+      "expected": "maize_gray_leaf_spot",
+      "crop": "Maize",
+      "condition": "gray_leaf_spot",
+      "elapsed_ms": 380.2,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "cotton_aphid",
+      "sha256": "2c950c866a701bb6ed9d10741899efb9347b928acde73310ff6e2370ef9ee5e3",
+      "expected": "cotton_aphid",
+      "crop": "Cotton",
+      "condition": "aphid",
+      "elapsed_ms": 405.5,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "wheat_healthy",
+      "sha256": "2a1747bbb38ccf84bd05005eb88b43944566997610299073e4a0c9355a75c294",
+      "expected": "wheat_healthy",
+      "crop": "Wheat",
+      "condition": "healthy",
+      "elapsed_ms": 311.5,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "sugarcane_healthy",
+      "sha256": "9687b3e7bfaa01058e93a17050097605178b2e43ea728836b986794bc905f871",
+      "expected": "sugarcane_healthy",
+      "crop": "Sugarcane",
+      "condition": "healthy",
+      "elapsed_ms": 577.5,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "maize_healthy",
+      "sha256": "7fb666becacf84c55e0b491aa7765876747d8283e20e7f9788edb4ac7a0298b4",
+      "expected": "maize_healthy",
+      "crop": "Maize",
+      "condition": "healthy",
+      "elapsed_ms": 318.6,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    },
+    {
+      "truth": "cotton_healthy",
+      "sha256": "a7caf465a2a1078d62867b3386464870a6c3b2839412154305df63a2341f322b",
+      "expected": "cotton_healthy",
+      "crop": "Cotton",
+      "condition": "healthy",
+      "elapsed_ms": 434.2,
+      "model_version": "8a2dd00ca87e",
+      "experimental": true
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "id": "0056b49de7f9c13be0ef6d8e74ac189d66d02c561e9c551a3532184106b32e5e",
+      "expected": "unsupported-crop",
+      "passed": true,
+      "result": {
+        "status": "unsupported-crop",
+        "message": "Rice is not supported by this condition adapter. No condition prediction was made.",
+        "crop": "Rice",
+        "condition": null,
+        "needs_expert_review": true,
+        "supported_conditions": [],
+        "photo_check": {
+          "status": "passed",
+          "identified_crop": "Rice",
+          "looks_like": null,
+          "crop_mismatch": false,
+          "quality": [
+            "several-leaves"
+          ]
+        },
+        "elapsed_ms": 2029.4,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "0056b49de7f9c13be0ef6d8e74ac189d66d02c561e9c551a3532184106b32e5e",
+      "selected_crop": "Rice",
+      "expected": "unsupported-crop",
+      "passed": true,
+      "result": {
+        "status": "unsupported-crop",
+        "message": "You selected Rice, which is not supported by this condition adapter. No condition prediction was made.",
+        "crop": "Rice",
+        "condition": null,
+        "needs_expert_review": true,
+        "supported_conditions": [],
+        "photo_check": null,
+        "elapsed_ms": 0.0,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "00cda5af3d326a6af94ede8873d1d744cab90404d557781a1c2e6d27cc92fffe",
+      "expected": "unsupported-crop",
+      "passed": true,
+      "result": {
+        "status": "crop-confirmation-required",
+        "message": "The photo check suggests Maize, but grass crops can be confused. Confirm the crop using the selector before condition screening.",
+        "crop": "Maize",
+        "condition": null,
+        "needs_expert_review": true,
+        "supported_conditions": [
+          "armyworm",
+          "common_rust",
+          "gray_leaf_spot",
+          "healthy"
+        ],
+        "photo_check": {
+          "status": "passed",
+          "identified_crop": "Maize",
+          "looks_like": null,
+          "crop_mismatch": false,
+          "quality": []
+        },
+        "elapsed_ms": 1942.7,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "00cda5af3d326a6af94ede8873d1d744cab90404d557781a1c2e6d27cc92fffe",
+      "selected_crop": "Rice",
+      "expected": "unsupported-crop",
+      "passed": true,
+      "result": {
+        "status": "unsupported-crop",
+        "message": "You selected Rice, which is not supported by this condition adapter. No condition prediction was made.",
+        "crop": "Rice",
+        "condition": null,
+        "needs_expert_review": true,
+        "supported_conditions": [],
+        "photo_check": null,
+        "elapsed_ms": 0.0,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "00d44f321e8c2278fbdf3ccb2f51bdd3e43253f6bd04eedb08ac69787f8a40a0",
+      "expected": "unsupported-crop",
+      "passed": true,
+      "result": {
+        "status": "crop-confirmation-required",
+        "message": "The photo check suggests Wheat, but grass crops can be confused. Confirm the crop using the selector before condition screening.",
+        "crop": "Wheat",
+        "condition": null,
+        "needs_expert_review": true,
+        "supported_conditions": [
+          "healthy",
+          "powdery_mildew"
+        ],
+        "photo_check": {
+          "status": "passed",
+          "identified_crop": "Wheat",
+          "looks_like": null,
+          "crop_mismatch": false,
+          "quality": []
+        },
+        "elapsed_ms": 1907.8,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "00d44f321e8c2278fbdf3ccb2f51bdd3e43253f6bd04eedb08ac69787f8a40a0",
+      "selected_crop": "Rice",
+      "expected": "unsupported-crop",
+      "passed": true,
+      "result": {
+        "status": "unsupported-crop",
+        "message": "You selected Rice, which is not supported by this condition adapter. No condition prediction was made.",
+        "crop": "Rice",
+        "condition": null,
+        "needs_expert_review": true,
+        "supported_conditions": [],
+        "photo_check": null,
+        "elapsed_ms": 0.0,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    },
+    {
+      "id": "generated-blue-square",
+      "expected": "not-a-plant",
+      "passed": true,
+      "result": {
+        "status": "not-a-plant",
+        "message": "No crop photo was identified. No condition prediction was made.",
+        "crop": null,
+        "condition": null,
+        "needs_expert_review": true,
+        "supported_conditions": [],
+        "photo_check": {
+          "status": "not-a-plant",
+          "identified_crop": null,
+          "looks_like": null,
+          "crop_mismatch": false,
+          "quality": []
+        },
+        "elapsed_ms": 1855.9,
+        "model_version": "8a2dd00ca87e",
+        "experimental": true
+      }
+    }
+  ]
+}
